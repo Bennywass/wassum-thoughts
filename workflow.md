@@ -22,6 +22,12 @@ Timeline is estimated from kickoff. Replace week numbers with calendar dates whe
 - **Developer:** Builds, tests, deploys, and documents the website.
 - **Editor:** Prepares and reviews articles and reviews before publication.
 
+## Dedired Features
+| Name | Description | Acceptence Criteria |
+|---|---|---|
+| Header Tab | Build a header tab that has the following links: Film, Gaming, TV, Thought Bubble, About, Home | Each link takes the user to the proper tab regardless of the page the user is on. |
+| Sub Header Menu | Users will be able to access sub pages via a drop down sub header that include the following pages: Reviews, Articles. | User will have an arrow that is clickable, The arrow will dropdown a subheader when clicked, each link on the dropdown are clickable, the link takes the user to the appropriate page when clicked. |
+
 ## Launch checklist
 - [ ] Navigation and core pages work on mobile and desktop.
 - [ ] Content includes clear titles, authors, publication dates, and categories.
